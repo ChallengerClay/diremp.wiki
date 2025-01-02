@@ -1,0 +1,1 @@
+No soy el autor de este proyecto, todo esto fue un tutorial de React y Laravel realizado por JLuis Dev en su canal 
